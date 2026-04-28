@@ -40,11 +40,22 @@ This architecture is intentional to simulate an early-stage product that is read
 
 ## File Breakdown
 
-#### Core & Configuration
-- **[server.ts](file:///Users/watkajtys/Downloads/agile-velocity-kanban/server.ts)**: The mock server providing standard REST-like endpoints (`/api/columns`, `/api/tasks`) and serving the compiled frontend assets in production mode.
-- **[src/main.tsx](file:///Users/watkajtys/Downloads/agile-velocity-kanban/src/main.tsx)**: The entry point that hydrates the React application, now equipped with a `Suspense` boundary to support asynchronous data loading.
-- **[src/App.tsx](file:///Users/watkajtys/Downloads/agile-velocity-kanban/src/App.tsx)**: The complete Kanban interface, handling drag-and-drop, modals, fetching operations, and responsive layouts.
-- **[src/index.css](file:///Users/watkajtys/Downloads/agile-velocity-kanban/src/index.css)**: Encapsulates layout overrides, font imports, and utility styles.
+Below is a clean breakdown of all files in this repository and their purpose:
+
+- **[.env.example](./.env.example)**: Example environment variables.
+- **[.gitignore](./.gitignore)**: Specifies files and directories ignored by Git.
+- **[README.md](./README.md)**: Project documentation.
+- **[index.html](./index.html)**: The main HTML file where the React app mounts.
+- **[metadata.json](./metadata.json)**: Contains metadata about the project.
+- **[package.json](./package.json)**: Defines project dependencies and scripts.
+- **[package-lock.json](./package-lock.json)**: Locks dependency versions.
+- **[server.ts](./server.ts)**: The mock server providing REST API endpoints (`/api/columns`, `/api/tasks`).
+- **[tsconfig.json](./tsconfig.json)**: TypeScript configuration.
+- **[vite.config.ts](./vite.config.ts)**: Configuration for the Vite build tool.
+- **src/**
+  - **[App.tsx](./src/App.tsx)**: The monolithic React component containing the Kanban board interface and logic.
+  - **[index.css](./src/index.css)**: Global styles and custom layout overrides.
+  - **[main.tsx](./src/main.tsx)**: The entry point that hydrates the React application.
 
 ### Prerequisites
 - Node.js (v18 or higher recommended)
